@@ -12,8 +12,10 @@
 
 - **Python**
 - **C/C++**
-- **Machine Learning and Deep Learning**
+- **Machine Learning**
+- **Deep Learning**
 - **Image Processing**
+- **Computer Vision**
 
 ## Contact
 
