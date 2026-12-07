@@ -3,7 +3,7 @@
 ### 🚀 Research Interests:
 - Computer Vision
 - Deep Learning
-- Multimodal AI
+- Visual-SLAM
 - Autonomous Systems
 - AI for Aerospace and Defense Applications
 - Quantum Computing
